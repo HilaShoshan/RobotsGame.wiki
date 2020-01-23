@@ -18,6 +18,7 @@ _This class implements node_data interface, and representing a Node:_
 ### Functions: 
 
 1. public int compareTo(Object obj) 
+
    (implements compareTo method in Comparable interface).
      * This method compare between two objects (it will be nodes).
      * The two objects are: this Node & another one we get like object.
