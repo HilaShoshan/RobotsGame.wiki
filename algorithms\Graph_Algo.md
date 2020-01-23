@@ -1,6 +1,6 @@
 _This class implements the interface graph_algorithms, and represents the set of graph-theory algorithms_
 
-_### Let's go over the methods..._
+### Let's go over the methods...
 ### Constructors:
 
 1. public Graph_Algo()
