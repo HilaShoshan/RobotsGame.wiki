@@ -27,3 +27,6 @@ _We use Graph_Algo algorithms to try to reach the maximum number of points. _
 ** NOTE: At the top left you can choose to see that things from DataBase **
 
 ![](http://www.up2me.co.il/imgs/78121330.png)
+
+* At the end of the game, a window with the number of points and moves you made will open. 
+* And also a window to choose if you want to save a KML file of the game
