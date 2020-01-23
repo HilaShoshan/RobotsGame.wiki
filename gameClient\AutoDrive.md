@@ -1,5 +1,5 @@
-This class respresents an automatic game. 
-We use Graph_Algo algorithms to try to reach the maximum number of points. 
+_This class respresents an automatic game. _
+_We use Graph_Algo algorithms to try to reach the maximum number of points. _
 
 ### Methods: 
 ### Constructors: 
