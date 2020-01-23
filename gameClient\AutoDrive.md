@@ -19,3 +19,9 @@ _We use Graph_Algo algorithms to try to reach the maximum number of points. _
 * Then you should login to Game_Server eith your ID [and if you don't want to login with your id, you can use fake one: 999] 
 
 ![](http://www.up2me.co.il/imgs/11626263.png)
+
+* Now the GUI window of the game is opening, and the program is playing automatically
+
+![](http://www.up2me.co.il/imgs/71179377.png)
+
+** NOTE: At the top left you can choose to see that things from DataBase. 
