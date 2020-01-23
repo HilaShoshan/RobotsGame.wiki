@@ -23,5 +23,4 @@ _This class implements node_data interface, and representing a Node:_
      * The two objects are: this Node & another one we get like object.
      * It used for the priorityQueue in shortestPath method (Graph_Algo class).
      * The comparison is made by weight parameter of the Nodes (bigger weight --> bigger Node).
-     * @param obj = the Node to compare with
      * @return: 1 - if this Node is bigger, 0 - if the given Node is bigger
