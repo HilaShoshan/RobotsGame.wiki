@@ -22,4 +22,4 @@
    - Add the end of the KML file and try to create a string
    - (using BufferWriter)
 
-![]([url=http://www.up2me.co.il/v.php?file=5273175.png][img]http://www.up2me.co.il/thumbs/5273175.png[/img][/url])
+![](http://www.up2me.co.il/v.php?file=5273175.png)
