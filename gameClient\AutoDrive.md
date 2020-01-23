@@ -24,4 +24,6 @@ _We use Graph_Algo algorithms to try to reach the maximum number of points. _
 
 ![](http://www.up2me.co.il/imgs/71179377.png)
 
-** NOTE: At the top left you can choose to see that things from DataBase. 
+** NOTE: At the top left you can choose to see that things from DataBase **
+
+![](http://www.up2me.co.il/imgs/78121330.png)
