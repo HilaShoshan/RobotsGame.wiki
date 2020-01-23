@@ -6,8 +6,8 @@ Asking the user what game type he or she would like to choose:
 
 * Auto Drive (automatic game - with our algorithms)
 
-
+![](http://www.up2me.co.il/imgs/5374111.png)
 
 Then you'll need to choose a stage
 
-![]([url=http://www.up2me.co.il/v.php?file=33684940.png][img]http://www.up2me.co.il/thumbs/33684940.png[/img][/url])
+![](http://www.up2me.co.il/imgs/33684940.png)
